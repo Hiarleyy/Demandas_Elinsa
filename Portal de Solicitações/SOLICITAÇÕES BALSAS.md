@@ -1,5 +1,5 @@
 
-
+---
 - informar campos obrigatórios do comprovante das balsas
 - adicionar data limite para os envios dos comprovantes 
 ---
@@ -11,4 +11,5 @@ A medição precisa indicar :
 - ocorrência e nota de serviço é pago pela equatorial - GSTC e GEOM;
 - evidencia de gerente evidencia de executivo e evidencia de coordenador **não são reembolsados;**
 - DIAGRAMA/ORDEM e uma conta para pagamento - diferencia pex ou kpex
+- ---
 - 
